@@ -189,5 +189,16 @@
   "location": null,
   "source": "Exam marks and course grades -- now available: 26.F.LAWS213: Public Law",
   "msg_id": "1a2150c77fc43038"
+ },
+ {
+  "id": "5aaf69fe-e44b-53ec-bc1b-fe26b6b3e8dc",
+  "summary": "Assignment due: 2026 Legal Research Foundation Annual Writing Awards - ca...",
+  "type": "assignment",
+  "course": "other",
+  "date": "2027-03-25",
+  "time": null,
+  "location": null,
+  "source": "2026 Legal Research Foundation Annual Writing Awards - call for entries: Navigating the Law School",
+  "msg_id": "1a25c8b074a20909"
  }
 ]
